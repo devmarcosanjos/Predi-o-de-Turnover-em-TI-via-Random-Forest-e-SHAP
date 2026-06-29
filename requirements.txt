@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+scikit-learn
+shap
+plotly
+matplotlib
+kagglehub
